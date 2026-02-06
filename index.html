@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>動物数秘術 | 恋愛性格診断</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-overlay"></div>
+    <div class="stars"></div>
+
+    <main class="container">
+        <header>
+            <h1>動物数秘術<br>恋愛占い</h1>
+            <p class="subtitle">あなたの恋愛タイプと傾向を診断します</p>
+        </header>
+
+        <section id="input-section" class="card active">
+            <div class="form-group">
+                <label for="birthdate">生年月日を教えてください</label>
+                <input type="date" id="birthdate" required>
+            </div>
+            <button id="fortune-btn" class="primary-btn">診断スタート <span class="sparkle">✨</span></button>
+        </section>
+
+        <section id="loading-section" class="card hidden">
+            <div class="loader">
+                <div class="heart-spinner">
+                    <div></div>
+                </div>
+                <p>分析中...</p>
+            </div>
+        </section>
+
+        <section id="result-section" class="card hidden">
+            <h2>あなたの動物タイプ</h2>
+            <div class="result-animal">
+                <div id="animal-icon" class="animal-icon">🦁</div>
+                <h3 id="animal-name" class="animal-name">王冠のライオン</h3>
+            </div>
+
+            <div class="fortune-content">
+                <h4 class="fortune-title">恋愛性格診断</h4>
+                <p id="fortune-text" class="fortune-text">
+                    あなたは一見...
+                </p>
+            </div>
+
+            <div class="lucky-box">
+                <div class="lucky-item">
+                    <span>ラッキーカラー</span>
+                    <strong id="lucky-color">レッド</strong>
+                </div>
+                <div class="lucky-item">
+                    <span>ラッキーアイテム</span>
+                    <strong id="lucky-item">アンティークの時計</strong>
+                </div>
+            </div>
+
+            <button id="retry-btn" class="secondary-btn">もう一度占う</button>
+        </section>
+    </main>
+
+    <footer>
+        <small>© 2026 Destiny Fortune</small>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
